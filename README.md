@@ -10,9 +10,13 @@ comment:
 
 -->
 
+<img width="1344" height="756" alt="c_crashkurs_header" src="https://github.com/user-attachments/assets/65334c89-ad52-4b1d-9f00-3c80f89d2a5d" />
+
 [![LiaScript](https://raw.githubusercontent.com/LiaScript/LiaScript/master/badges/course.svg)](https://LiaScript.github.io/course/?https://github.com/aheil/hhn-c) 
 
 # C Crashkurs
+
+
 
 C Crashkurs zur Vorlesung Betriebssystem an der Hochschule Heilbronn im Studiengang  Software Engineering Bachelor (SEB). 
 
